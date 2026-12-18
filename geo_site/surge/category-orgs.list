@@ -119,13 +119,5 @@ DOMAIN-SUFFIX,worldemojiawards.com
 DOMAIN-SUFFIX,worldemojiday.com
 DOMAIN-SUFFIX,wto.org
 DOMAIN-SUFFIX,xn--yt8h.la
-DOMAIN,a.ppy.sh
-DOMAIN,assets.ppy.sh
-DOMAIN,c.ppy.sh
 DOMAIN,csis-prod.s3.amazonaws.com
-DOMAIN,lazer.ppy.sh
-DOMAIN,m1.ppy.sh
-DOMAIN,notify.ppy.sh
-DOMAIN,osu.ppy.sh
 DOMAIN,sentry.ppy.sh
-DOMAIN,spectator.ppy.sh
